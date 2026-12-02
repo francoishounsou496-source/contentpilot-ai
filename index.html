@@ -1,1 +1,61 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ContentPilot AI</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:white;font-family:Arial,sans-serif}
+header{padding:22px;border-bottom:1px solid #273047}
+.logo{font-size:22px;font-weight:bold;color:#a78bfa}
+.logo span{color:white}
+main{max-width:650px;margin:45px auto;padding:20px}
+h1{text-align:center;font-size:34px}
+.intro{text-align:center;color:#aab3c5;line-height:1.6}
+.panel{background:#151d32;border:1px solid #303b57;border-radius:18px;padding:22px;margin-top:28px}
+label{display:block;margin:17px 0 8px;font-weight:bold}
+select,textarea{width:100%;padding:14px;border-radius:10px;border:1px solid #3a4662;background:#0b1020;color:white;font-size:15px}
+textarea{min-height:110px}
+button{width:100%;padding:16px;margin-top:20px;border:0;border-radius:10px;background:#8b5cf6;color:white;font-size:16px;font-weight:bold}
+#result{display:none;white-space:pre-wrap;line-height:1.7;margin-top:20px;background:#0b1020;padding:17px;border-radius:10px}
+footer{text-align:center;color:#8892a7;padding:30px}
+</style>
+</head>
+<body>
+<header><div class="logo">✦ ContentPilot <span>AI</span></div></header>
+<main>
+<h1>Create Better Content with AI</h1>
+<p class="intro">Create engaging social media content, product descriptions and marketing ideas in seconds.</p>
+<div class="panel">
+<h2>Content Generator</h2>
+<label for="platform">Choose your platform</label>
+<select id="platform">
+<option>TikTok</option><option>Instagram</option><option>Facebook</option><option>YouTube</option>
+</select>
+<label for="type">Content type</label>
+<select id="type">
+<option>Product promotion</option><option>Video script</option><option>Advertisement</option><option>Social media caption</option>
+</select>
+<label for="topic">Describe your product or idea</label>
+<textarea id="topic" placeholder="Example: A trendy clothing store selling stylish outfits..."></textarea>
+<button onclick="generate()">Generate Content ✨</button>
+<div id="result"></div>
+</div>
+</main>
+<footer>© 2026 ContentPilot AI. All rights reserved.</footer>
+<script>
+function generate(){
+const platform=document.getElementById("platform").value;
+const type=document.getElementById("type").value;
+const topic=document.getElementById("topic").value.trim();
+const result=document.getElementById("result");
+if(!topic){alert("Please describe your product or idea.");return;}
+result.style.display="block";
+result.textContent="DEMO CONTENT — NOT AI GENERATED YET\n\nPlatform: "+platform+"\nContent type: "+type+"\n\nYour topic: "+topic+"\n\nDiscover something amazing! ✨ Bring your ideas to life with our latest collection. Make your next move today!\n\nCall to action: Discover more today!\n\n#ContentCreation #Marketing #SocialMedia";
+}
+</script>
+</body>
+</html>
+
